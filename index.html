@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <header>
+            <logo></logo>
+            <nav></nav>
+        <!DOCTYPE html>
+        <html lang="en">
+            <head>
+                <meta charset="utf-8" />
+                <meta name="viewport" content="width=device-width,initial-scale=1" />
+                <title>Dashboard · Project</title>
+                <link rel="preconnect" href="https://fonts.googleapis.com">
+                <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+                <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+                <link rel="stylesheet" href="style.css">
+            </head>
+            <body>
+                <div class="app">
+                    <aside class="sidebar">
+                        <div class="brand">
+                            <div class="logo">PB</div>
+                            <div class="brand-info">
+                                <h1>Project</h1>
+                                <small>Admin</small>
+                            </div>
+                        </div>
+                        <nav class="nav">
+                            <a class="nav-item active">Overview</a>
+                            <a class="nav-item">Analytics</a>
+                            <a class="nav-item">Services</a>
+                            <a class="nav-item">Reports</a>
+                            <a class="nav-item">Settings</a>
+                        </nav>
+                        <div class="sidebar-footer">&copy; <span id="year"></span> Project</div>
+                    </aside>
+
+                    <div class="main">
+                        <header class="topbar">
+                            <div class="search">
+                                <input placeholder="Search..." />
+                            </div>
+                            <div class="top-actions">
+                                <button class="btn">New</button>
+                                <div class="profile">MF</div>
+                            </div>
+                        </header>
+
+                        <section class="content">
+                            <section class="cards">
+                                <div class="card">
+                                    <div class="card-title">Active Services</div>
+                                    <div class="card-value">3</div>
+                                </div>
+                                <div class="card">
+                                    <div class="card-title">Total Users</div>
+                                    <div class="card-value">1,248</div>
+                                </div>
+                                <div class="card">
+                                    <div class="card-title">Errors</div>
+                                    <div class="card-value">2</div>
+                                </div>
+                                <div class="card">
+                                    <div class="card-title">Uptime</div>
+                                    <div class="card-value">99.9%</div>
+                                </div>
+                            </section>
+
+                            <section class="panels">
+                                <div class="panel chart">
+                                    <div class="panel-header">Usage (last 30 days)</div>
+                                    <div class="placeholder">[Chart placeholder]</div>
+                                </div>
+
+                                <div class="panel table">
+                                    <div class="panel-header">Recent Activity</div>
+                                    <table>
+                                        <thead>
+                                            <tr><th>User</th><th>Action</th><th>When</th></tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr><td>Alice</td><td>Deployed service</td><td>2h ago</td></tr>
+                                            <tr><td>Bob</td><td>Reported bug</td><td>5h ago</td></tr>
+                                            <tr><td>Clara</td><td>Updated settings</td><td>1d ago</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+                        </section>
+
+                        <footer class="footer">Made with care — Dashboard</footer>
+                    </div>
+                </div>
+
+                <script>
+                    document.getElementById('year').textContent = new Date().getFullYear();
+                </script>
+            </body>
+        </html>
